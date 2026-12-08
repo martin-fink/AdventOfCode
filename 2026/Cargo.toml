@@ -23,4 +23,9 @@ path = "src/day04/main.rs"
 name = "day05"
 path = "src/day05/main.rs"
 
+[[bin]]
+name = "day07"
+path = "src/day07/main.rs"
+
 [dependencies]
+z3 = { version = "0.25.0", features = ["bundled"] }
